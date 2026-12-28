@@ -11,6 +11,8 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
+[![Visitar o site](https://img.shields.io/badge/Visitar_o_site-6D5DF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ideiatech365.com.br)
+
 [Produtos](#-produtos) · [Destaques](#-destaques) · [Contato](#-contato)
 
 <img src="imagens/capa.jpg" alt="Página inicial da vitrine IdeiaTech365" width="100%">
