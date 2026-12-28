@@ -74,7 +74,7 @@ Desenvolvido por **IdeiaTech365**, com atendimento em todo o Brasil.
 
 Quer ver uma demonstração ou acompanhar um projeto em desenvolvimento? Mande uma mensagem:
 
-[![Falar no WhatsApp](https://img.shields.io/badge/Falar_no_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5565996956466)
+[![Falar no WhatsApp](https://img.shields.io/badge/Falar_no_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5565999732097)
 
 ---
 
